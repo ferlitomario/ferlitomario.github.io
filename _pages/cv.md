@@ -9,6 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
+[**<i class="fas fa-file-pdf"></i> Download PDF Version**](/files/PlushCV.pdf){: .btn .btn--info}
+
+<br>
+
 ## Education
 
 * **B.Sc. in Computer Engineering**
