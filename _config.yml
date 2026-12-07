@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Mario Ferlito"
 title_separator          : "-"
 name                     : &name "Mario Ferlito" # Update this with your name, this is used in the title and author meta tag
-description              : &description "Engineer Student in Computer Science"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Computer Engineering student interested in software engineering, artificial intelligence and web development."   # Default site description
 url                      : https://ferlitomario.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -25,7 +25,7 @@ author:
   # Biographic information
   avatar           : "FERLITO.jpg"
   name             : "Mario Ferlito"
-  bio              : "Engineer Student in Computer Science"
+  bio              : "Computer Engineering student"
   pronouns         : "he/him" # e.g. he/him, she/her, they/them, ze/zir
   location         : "Catania, Italy"
   employer         : "University of Catania"
@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : # URL
   inspire-hep      : # URL
   impactstory      : # URL
   # orcid            : "http://orcid.org/yourorcidurl"
@@ -54,7 +54,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -78,15 +78,6 @@ author:
   xing             : # Username
   youtube          : # Username
   zhihu            : # Username
-
-# Publication Category - The following the list of publication categories and their headings
-publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
-  conferences:
-    title: 'Conference Papers'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
@@ -217,9 +208,6 @@ kramdown:
 
 
 collections:
-  publications:
-    output: true
-    permalink: /:collection/:path/
   portfolio:
     output: true
     permalink: /:collection/:path/

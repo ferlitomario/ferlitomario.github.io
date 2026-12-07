@@ -1,17 +1,20 @@
 ---
-layout: archive
+layout: content-page
 title: "CV"
+eyebrow: "Background"
+lead: "My education, technical skills and work experience."
 permalink: /cv/
-author_profile: true
+author_profile: false
+content_class: cv-content
+actions:
+  - label: "Download PDF version"
+    url: /files/PlushCV.pdf
+    primary: true
+  - label: "Email me"
+    url: mailto:ferlitomario99@gmail.com
 redirect_from:
   - /resume
 ---
-
-{% include base_path %}
-
-[**<i class="fas fa-file-pdf"></i> Download PDF Version**](/files/PlushCV.pdf){: .btn .btn--info}
-
-<br>
 
 ## Education
 
@@ -31,5 +34,3 @@ redirect_from:
 ## Work Experience
 
 * Successful maintenance of a software for bookshop(Stampamu SRL).
-
----

@@ -1,0 +1,140 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<main id="main" class="home" role="main">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero__content">
+      <p class="home-eyebrow">Computer Engineering · Catania, Italy</p>
+      <h1 id="home-title">Hi, I’m Mario.<span>I turn ideas into software.</span></h1>
+      <p class="home-hero__lead">
+        I’m a Computer Engineering student at the University of Catania with a
+        strong interest in software engineering, artificial intelligence and web development.
+      </p>
+      <p class="home-hero__description">
+        I enjoy understanding how things work, from low-level systems to the
+        interfaces people use every day.
+      </p>
+      <div class="home-hero__actions">
+        <a class="home-button home-button--primary" href="{{ base_path }}/portfolio/">View my projects</a>
+        <a class="home-button home-button--secondary" href="{{ base_path }}/cv/">View my CV</a>
+      </div>
+    </div>
+
+    <div class="home-hero__visual">
+      <img
+        class="home-hero__photo"
+        src="{{ base_path }}/images/FERLITO.jpg"
+        alt="Portrait of Mario Ferlito"
+        width="528"
+        height="560"
+        fetchpriority="high"
+      >
+      <span class="home-hero__badge" aria-hidden="true">&lt;/&gt;</span>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="interests-title">
+    <div class="home-section__heading">
+      <p class="home-eyebrow">What I do</p>
+      <h2 id="interests-title">A few areas I’m passionate about</h2>
+    </div>
+
+    <div class="home-card-grid">
+      <article class="home-card">
+        <span class="home-card__icon" aria-hidden="true">&lt;/&gt;</span>
+        <h3>Software Engineering</h3>
+        <p>Building understandable tools and learning how to design software that is reliable and maintainable.</p>
+      </article>
+
+      <article class="home-card">
+        <span class="home-card__icon" aria-hidden="true">AI</span>
+        <h3>Artificial Intelligence</h3>
+        <p>Exploring how intelligent systems work and how they can be applied to concrete, useful problems.</p>
+      </article>
+
+      <article class="home-card">
+        <span class="home-card__icon" aria-hidden="true">www</span>
+        <h3>Web Development</h3>
+        <p>Creating clear and accessible web experiences, with attention to both implementation and usability.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="projects-title">
+    <div class="home-section__heading home-section__heading--row">
+      <div>
+        <p class="home-eyebrow">Selected work</p>
+        <h2 id="projects-title">Projects I’ve been working on</h2>
+      </div>
+      <a class="home-text-link" href="{{ base_path }}/portfolio/">All projects <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="home-project-grid">
+      <article class="home-project">
+        <p class="home-project__meta">Python · Git internals</p>
+        <h3>Pygit</h3>
+        <p>A personal implementation of Git, built to explore how version control works under the hood.</p>
+        <a class="home-text-link" href="https://github.com/ferlitomario/Pygit">View repository <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="home-project">
+        <p class="home-project__meta">C · Linux · IPC</p>
+        <h3>Linguaggio C e IPC</h3>
+        <p>A collection of C and inter-process communication exercises developed in a Linux environment.</p>
+        <a class="home-text-link" href="https://github.com/ferlitomario/Linguaggio_C_and_IPC">View repository <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-section home-stack" aria-labelledby="stack-title">
+    <div class="home-section__heading">
+      <p class="home-eyebrow">My setup</p>
+      <h2 id="stack-title">My current stack</h2>
+      <p class="home-stack__intro">The tools I use every day and the language I’m focusing on right now.</p>
+    </div>
+
+    <div class="home-stack__grid">
+      <article class="stack-card">
+        <div class="stack-card__icon">
+          <img src="{{ base_path }}/images/stack/apple.svg" alt="" width="32" height="32" loading="lazy">
+        </div>
+        <div>
+          <h3>MacBook Air M1</h3>
+          <p>My everyday development machine.</p>
+        </div>
+      </article>
+
+      <article class="stack-card">
+        <div class="stack-card__icon">
+          <img src="{{ base_path }}/images/stack/rex.webp" alt="" width="32" height="32" loading="lazy">
+        </div>
+        <div>
+          <h3>Rex</h3>
+          <p>My main terminal.</p>
+        </div>
+      </article>
+
+      <article class="stack-card">
+        <div class="stack-card__icon">
+          <img src="{{ base_path }}/images/stack/c.svg" alt="" width="32" height="32" loading="lazy">
+        </div>
+        <div>
+          <h3>C</h3>
+          <p>The language I’m using the most right now.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-contact" aria-labelledby="contact-title">
+    <div>
+      <p class="home-eyebrow">Get in touch</p>
+      <h2 id="contact-title">Want to know more?</h2>
+      <p>You can explore my background in the CV or contact me directly by email.</p>
+    </div>
+    <a class="home-button home-button--primary" href="mailto:{{ site.author.email }}">Send me an email</a>
+  </section>
+</main>

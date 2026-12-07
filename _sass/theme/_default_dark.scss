@@ -1,31 +1,31 @@
 /* ==========================================================================
-   DARK THEME
+   DEFAULT DARK THEME
    ========================================================================== */
 
 /* Color codes used for the theme */
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
+$gray                       : #94a3b8;
+$dark-gray                  : #cbd5e1;
+$darker-gray                : #e2e8f0;
+$light-gray                 : #94a3b8;
 
-$background                 : #474747;
-$background-light           : mix(#fff, $background, 80%);
-$background-lighter         : mix(#fff, $background, 90%);
-$text                       : #ffffff;
-$link                       : #0ea1c5;
-$link-dark                  : mix(#000, $link, 25%);
-$link-light                 : mix(#fff, $link, 25%);
+$background                 : #0b1120;
+$background-light           : #1e293b;
+$background-lighter         : #263449;
+$text                       : #e2e8f0;
+$link                       : #a5b4fc;
+$link-dark                  : #c7d2fe;
+$link-light                 : #818cf8;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
-$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #f87171;
+$info-color                 : #818cf8;
+$notice-color               : #94a3b8;
+$success-color              : #4ade80;
+$warning-color              : #fbbf24;
 
 /* Other basic settings for the template */
 $border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.2);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
@@ -35,20 +35,33 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Dark theme for the site */
 html[data-theme="dark"] {
-    --global-base-color                 : #{$background};
-    --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #{$light-gray};
-    --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
-    --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$background-light};
-    --global-text-color                 : #{$text};
-    --global-text-color-light           : #f3f3f3;
-    --global-thead-color                : #{$background-lighter};
+    --global-base-color                 : #818cf8;
+    --global-bg-color                   : #0b1120;
+    --global-footer-bg-color            : #0f172a;
+    --global-border-color               : #263449;
+    --global-dark-border-color          : #334155;
+    --global-code-background-color      : #111c33;
+    --global-code-text-color            : #c7d2fe;
+    --global-fig-caption-color          : #a7b2c3;
+    --global-link-color                 : #a5b4fc;
+    --global-link-color-hover           : #c7d2fe;
+    --global-link-color-visited         : #c4b5fd;
+    --global-masthead-link-color        : #f1f5f9;
+    --global-masthead-link-color-hover  : #a5b4fc;
+    --global-text-color                 : #e2e8f0;
+    --global-text-color-light           : #a7b2c3;
+    --global-thead-color                : #172033;
+
+    /* Custom portfolio design tokens */
+    --global-surface-color              : #111a2e;
+    --global-accent-secondary           : #2dd4bf;
+    --global-accent-soft                : #172033;
+    --global-accent-shadow              : rgba(129, 140, 248, 0.25);
+    --global-button-bg                  : #818cf8;
+    --global-button-bg-hover            : #a5b4fc;
+    --global-button-text                : #111827;    --global-card-shadow                : 0 1px 2px rgba(0, 0, 0, 0.2), 0 14px 36px rgba(0, 0, 0, 0.24);
+    --global-card-shadow-hover          : 0 5px 10px rgba(0, 0, 0, 0.24), 0 20px 46px rgba(0, 0, 0, 0.34);
+    --global-masthead-bg                : rgba(11, 17, 32, 0.88);
+    --global-glow-color                 : rgba(129, 140, 248, 0.1);
+    --global-glow-secondary             : rgba(45, 212, 191, 0.06);
 }
